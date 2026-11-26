@@ -1,13 +1,16 @@
 > ## 🍎 Grok Desktop · Mac 版（Happy AI 补打包）
+
+> 最后核查：2026-11-26。本仓库的安装包基于 v1.2.5，上游已经出到 v1.3.0。安装包校验码和说明页一致；这次没有重新安装和登录，登录、人机验证、快捷键、额度显示都没有重新验。
+>
+> 阿浩补打包的 Grok 桌面客户端 Mac 版，下载与环境要求见下文；更多 AI 实战做法在[资料站](https://cal.wutuobangai.com)。工具问题请在本仓库提 Issue；其他到[会员站](https://wutuobangai.top)的微信入口找服务台或阿浩。
+>
 > 原作者只发了 Windows / Linux 版，我们用**原作者源码、一行功能不改**补打了 Mac 版（苹果芯片 arm64 / Intel x64 两个 dmg）。
 >
-> **⬇️ 下载**：[Releases](https://github.com/wutuobangai/Grok-Desktop/releases) 里 `Grok-Desktop-v1.2.5-mac-arm64.dmg`（M 系列芯片）或 `-mac-x64.dmg`（Intel）· Windows 请用原作者官方安装包 [AnRkey/Grok-Desktop Releases](https://github.com/AnRkey/Grok-Desktop/releases)
+> **⬇️ 下载 v1.2.5 整合包**：[Mac 苹果芯片 ZIP](https://github.com/wutuobangai/Grok-Desktop/releases/download/v1.2.5-happyai/00-Recommended-macOS-AppleSilicon.zip) · [Mac Intel ZIP](https://github.com/wutuobangai/Grok-Desktop/releases/download/v1.2.5-happyai/00-Recommended-macOS-Intel.zip) · [Windows ZIP](https://github.com/wutuobangai/Grok-Desktop/releases/download/v1.2.5-happyai/00-Recommended-Windows.zip)。先解压，再打开包内 DMG 或 EXE。上游最新版本另见 [AnRkey Releases](https://github.com/AnRkey/Grok-Desktop/releases)；2026-11-26 核到为 v1.3.0，本仓库尚未跟进。
 >
 > Mac 版未签名，第一次打开：**系统设置 → 隐私与安全性 → 仍要打开**（详见 [happyai/NOTICE-说明.md](happyai/NOTICE-说明.md)）
 >
-> 🧑‍💻 **维护者 Happy AI · 阿浩**（抖音「跟着阿浩玩Ai」）｜要 Grok 会员：**[Grok 会员正规充值（含质保）](https://wutuobangai.top/tool.html?id=grok-recharge-1m-nowarranty&utm_source=github&utm_medium=readme&utm_campaign=grok-desktop-20260924)**｜官网 **[wutuobangai.top](https://wutuobangai.top/?utm_source=github&utm_medium=readme&utm_campaign=grok-desktop-20260924)**：ChatGPT Plus / Pro、Claude Pro / Max、Grok、Gemini 会员正规充值，24 小时内交付，有售后｜[AI 免费知识库](https://wutuobangai.top/knowledge.html?utm_source=github&utm_medium=readme&utm_campaign=grok-desktop-20260924)
 >
-> <img src="https://cdn.wutuobangai.com/tools/common/happyai-wecom-qr.png" width="160" alt="扫码加阿浩企业微信"> 扫码加阿浩（企业微信），装不上、登不进都可以问，送一次 AI 诊断。
 >
 > 本仓库 fork 自 [AnRkey/Grok-Desktop](https://github.com/AnRkey/Grok-Desktop)（GPL-2.0，请优先支持原作者）；我们只加了 Mac 构建配置与云端构建工作流，改动同样以 GPL-2.0 开源，改了什么见 [NOTICE-说明](happyai/NOTICE-说明.md)。
 

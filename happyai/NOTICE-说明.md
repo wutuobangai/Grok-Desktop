@@ -6,7 +6,7 @@
 - 原作者：AnRkey（anrkey@gmail.com）
 - 原仓库：https://github.com/AnRkey/Grok-Desktop
 - 许可证：GNU General Public License v2.0（见仓库根目录 `LICENSE`，原文未改动；Electron 自身许可见 `LICENSE_Electron`）
-- 本 fork 基于原仓库 main 分支提交 `6af8d48`（2025-12-20，对应官方最新 Release v1.2.5）
+- 本 fork 基于原仓库 main 分支提交 `6af8d48`（2025-12-20，对应当时的 Release v1.2.5；2026-11-26 上游最新为 v1.3.0，本 fork 尚未跟进）
 
 Grok 是 xAI 的产品。本项目与 xAI、原作者均无隶属关系；原作者官方只发布 Windows / Linux 安装包，Mac 版是原仓库 issue #19 用户长期在求的。
 
